@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clínica Viver Mulher | Fisioterapia Pélvica Integrativa em Brasília</title>
+<meta name="description" content="Fisioterapia pélvica, acupuntura e osteopatia em um espaço exclusivo para mulheres na Asa Norte, Brasília. Gestação, pós-parto, escapes de urina, dor pélvica e menopausa.">
+<link rel="icon" href="assets/img/flor.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,50;1,9..144,300..600,100&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="flor" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"><path d="M50 6c9 9 13 19 13 30s-4 21-13 30c-9-9-13-19-13-30S41 15 50 6Z"/><path d="M50 94c9-9 13-19 13-30s-4-21-13-30c-9 9-13 19-13 30s4 21 13 30Z"/><path d="M6 50c9-9 19-13 30-13s21 4 30 13c-9 9-19 13-30 13S15 59 6 50Z"/><path d="M94 50c-9-9-19-13-30-13s-21 4-30 13c9 9 19 13 30 13s21-4 30-13Z"/><path d="M19 19c12 0 23 4 31 12s12 19 12 31c-12 0-23-4-31-12S19 31 19 19Z"/><path d="M81 81c-12 0-23-4-31-12S38 50 38 38c12 0 23 4 31 12s12 19 12 31Z"/><path d="M81 19c0 12-4 23-12 31s-19 12-31 12c0-12 4-23 12-31s19-12 31-12Z"/><path d="M19 81c0-12 4-23 12-31s19-12 31-12c0 12-4 23-12 31s-19 12-31 12Z"/></g></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3c.2-.4.2-.8.1-.9l-.5-.2Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-5-5 5 5-5 5"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4m8-4v4"/></g></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M9 7.5v9l7.5-4.5L9 7.5Z"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="topo" id="topo">
+  <div class="topo__in">
+    <a href="#inicio" class="topo__logo" aria-label="Clínica Viver Mulher, início">
+      <img src="assets/img/logo-horizontal.png" alt="Viver Mulher, Fisioterapia Pélvica Integrativa" width="190" height="46">
+    </a>
+    <nav class="topo__nav" aria-label="Principal">
+      <a href="#inicio" class="ativo">Início</a>
+      <a href="#clinica">A clínica</a>
+      <a href="#fases">Para você</a>
+      <a href="#respirar">Como tratamos</a>
+      <a href="#equipe">Equipe</a>
+      <a href="#convenios">Convênios</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <button class="btn btn--escuro btn--sm js-form" data-origem="Topo do site">Agendar avaliação <svg><use href="#i-cal"/></svg></button>
+    <button class="topo__menu" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" id="inicio">
+  <div class="hero__texto">
+    <p class="selo"><svg><use href="#flor"/></svg> Fisioterapia pélvica integrativa na Asa Norte</p>
+    <h1 class="hero__titulo">
+      <span class="linha"><span>Viver bem.</span></span>
+      <span class="linha"><em>Viver mulher.</em></span>
+    </h1>
+    <span class="traco" aria-hidden="true"></span>
+    <p class="hero__sub">Fisioterapia pélvica, acupuntura e osteopatia para tratar escapes, dores e desconfortos e acompanhar você na gestação, no pós-parto e na menopausa. Em um espaço exclusivo para mulheres.</p>
+    <div class="hero__acoes">
+      <button class="btn btn--escuro js-form" data-origem="Hero">Agendar minha avaliação <svg><use href="#i-arrow"/></svg></button>
+      <button class="video-link js-video" data-src="assets/video/apresentacao.mp4" data-vertical="1">
+        <span class="video-link__play"><svg><use href="#i-play"/></svg></span>
+        <span><strong>Assista</strong><small>Conheça a clínica em 30s</small></span>
+      </button>
+    </div>
+  </div>
+  <div class="hero__foto">
+    <img src="assets/img/gestante-agachamento.jpg" alt="Fisioterapeuta da Viver Mulher orienta uma gestante em agachamento na clínica" width="1200" height="1181" fetchpriority="high">
+    <div class="hero__nota">
+      <strong>+1.000</strong>
+      <span>mulheres já receberam nossos cuidados</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUEIXAS (faixa sobreposta) ============ -->
+<section class="queixas" aria-label="Principais queixas tratadas">
+  <div class="queixas__grade">
+    <a href="#fases" class="queixa" data-fase="0">
+      <svg viewBox="0 0 48 48" class="queixa__ic"><path d="M24 6c6 9 12 15.5 12 23a12 12 0 0 1-24 0c0-7.5 6-14 12-23Z"/><path d="M18 31c1.5 3 4 4.5 7 4.5"/></svg>
+      <h3>Escapes de urina</h3>
+      <p>Ao tossir, rir, treinar ou correr</p>
+    </a>
+    <a href="#fases" class="queixa" data-fase="2">
+      <svg viewBox="0 0 48 48" class="queixa__ic"><circle cx="24" cy="24" r="15"/><circle cx="24" cy="24" r="7"/><path d="M24 9v-4M24 43v-4"/></svg>
+      <h3>Gestação e parto</h3>
+      <p>Preparo do assoalho pélvico</p>
+    </a>
+    <a href="#fases" class="queixa" data-fase="3">
+      <svg viewBox="0 0 48 48" class="queixa__ic"><path d="M10 18h28M10 24h28M10 30h28"/><rect x="7" y="12" width="34" height="24" rx="12"/></svg>
+      <h3>Pós-parto</h3>
+      <p>Diástase, cicatriz e retorno</p>
+    </a>
+    <a href="#fases" class="queixa" data-fase="1">
+      <svg viewBox="0 0 48 48" class="queixa__ic"><circle cx="24" cy="24" r="5"/><path d="M24 8v6M24 34v6M8 24h6M34 24h6M12.7 12.7l4.2 4.2M31.1 31.1l4.2 4.2M35.3 12.7l-4.2 4.2M16.9 31.1l-4.2 4.2"/></svg>
+      <h3>Dor pélvica</h3>
+      <p>Endometriose, cólicas e dor na relação</p>
+    </a>
+    <a href="#fases" class="queixa" data-fase="4">
+      <svg viewBox="0 0 48 48" class="queixa__ic"><path d="M31 9a15 15 0 1 0 8 25A13 13 0 0 1 31 9Z"/></svg>
+      <h3>Menopausa</h3>
+      <p>Ressecamento e desconforto íntimo</p>
+    </a>
+  </div>
+</section>
+
+<!-- ============ SOBRE ============ -->
+<section class="sobre" id="clinica">
+  <div class="sobre__foto">
+    <img src="assets/img/recepcao.jpg" alt="Recepção da Clínica Viver Mulher, com balcão de mármore e logotipo iluminado" loading="lazy" width="734" height="1100">
+    <button class="sobre__tour js-video" data-src="assets/video/espaco-h.mp4">
+      <span class="video-link__play"><svg><use href="#i-play"/></svg></span> Fazer um tour pelo espaço
+    </button>
+  </div>
+  <div class="sobre__texto">
+    <p class="selo"><svg><use href="#flor"/></svg> A clínica</p>
+    <h2 class="titulo">Um espaço planejado para você <em>se sentir segura.</em></h2>
+    <p>A Viver Mulher é um centro dedicado à saúde feminina em Brasília. Unimos protocolos baseados em evidências científicas a um atendimento humanizado e sem pressa, com sessões individuais em salas reservadas só para mulheres.</p>
+    <p>Aqui você entende o seu tratamento e aprende a cuidar do seu corpo. Tem paciente que chega na primeira gestação, volta na segunda e continua com a gente em outros momentos da vida.</p>
+    <dl class="numeros">
+      <div><dt><span class="js-conta" data-fim="15">0</span> anos</dt><dd>de atuação em saúde da mulher</dd></div>
+      <div><dt>+<span class="js-conta" data-fim="1000" data-milhar="1">0</span></dt><dd>mulheres já cuidadas</dd></div>
+      <div><dt><span class="js-conta" data-fim="2">0</span></dt><dd>especialistas tituladas em saúde da mulher</dd></div>
+      <div><dt><span class="js-conta" data-fim="100">0</span>%</dt><dd>exclusivo para mulheres</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ FASES DA VIDA (interativo) ============ -->
+<section class="fases" id="fases">
+  <div class="fases__cab">
+    <p class="selo"><svg><use href="#flor"/></svg> Para você</p>
+    <h2 class="titulo">Em que momento <em>você está?</em></h2>
+    <p class="fases__intro">Escolha a fase ou a queixa mais próxima da sua. Mostramos o que costuma aparecer, como tratamos e o que acontece na avaliação.</p>
+  </div>
+
+  <div class="trilha" role="tablist" aria-label="Fases e queixas">
+    <div class="trilha__linha"><span class="trilha__progresso"></span></div>
+    <button class="trilha__ponto ativo" role="tab" aria-selected="true" data-i="0"><i></i><span>Escapes e treino</span></button>
+    <button class="trilha__ponto" role="tab" aria-selected="false" data-i="1"><i></i><span>Dor e endometriose</span></button>
+    <button class="trilha__ponto" role="tab" aria-selected="false" data-i="2"><i></i><span>Gestação</span></button>
+    <button class="trilha__ponto" role="tab" aria-selected="false" data-i="3"><i></i><span>Pós-parto</span></button>
+    <button class="trilha__ponto" role="tab" aria-selected="false" data-i="4"><i></i><span>Menopausa</span></button>
+  </div>
+
+  <div class="fase" aria-live="polite">
+    <div class="fase__midia">
+      <video class="fase__video" muted loop playsinline autoplay preload="metadata" poster="assets/img/avaliacao-modelo-pelve.jpg"></video>
+      <img class="fase__img" alt="" hidden>
+    </div>
+    <div class="fase__conteudo">
+      <h3 class="fase__titulo"></h3>
+      <p class="fase__texto"></p>
+      <div class="fase__sinais">
+        <h4>É comum sentir</h4>
+        <ul class="fase__lista"></ul>
+      </div>
+      <div class="fase__como">
+        <h4>Como cuidamos</h4>
+        <ul class="fase__tecnicas"></ul>
+      </div>
+      <button class="btn btn--lilas js-form js-form-fase">Quero avaliar isso <svg><use href="#i-arrow"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESPIRAR (assinatura) ============ -->
+<section class="respirar" id="respirar">
+  <div class="respirar__texto">
+    <p class="selo"><svg><use href="#flor"/></svg> Como tratamos</p>
+    <h2 class="titulo">Não é só contrair. <em>É aprender a soltar também.</em></h2>
+    <p>O assoalho pélvico trabalha junto com a respiração. Quando você inspira, o diafragma desce e a pelve acompanha. Quando solta o ar, tudo sobe. Muita dor e muito escape vêm dessa coordenação, e não só de fraqueza.</p>
+    <p>Experimente: toque no botão e respire junto com o desenho. É esse tipo de percepção que você desenvolve nas sessões, com terapia manual, biofeedback e exercícios orientados.</p>
+    <div class="respirar__ctrl">
+      <button class="btn btn--escuro js-respirar" aria-pressed="false"><span class="js-respirar-rot">Respirar junto</span></button>
+      <p class="respirar__fala" aria-live="polite"><span class="js-fala">Pronta quando você estiver.</span></p>
+    </div>
+  </div>
+
+  <figure class="cilindro" aria-label="Desenho do core: diafragma em cima, assoalho pélvico embaixo, parede abdominal nas laterais">
+    <svg viewBox="0 0 420 460" class="cilindro__svg">
+      <defs>
+        <radialGradient id="g-ar" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#936CA0" stop-opacity=".28"/><stop offset="1" stop-color="#936CA0" stop-opacity="0"/></radialGradient>
+      </defs>
+      <ellipse class="c-ar" cx="210" cy="230" rx="120" ry="140" fill="url(#g-ar)"/>
+      <!-- costelas -->
+      <g class="c-costelas" fill="none" stroke="#C9B6D2" stroke-width="2" stroke-linecap="round">
+        <path d="M120 70c30-26 150-26 180 0"/><path d="M110 92c36-28 164-28 200 0"/><path d="M104 114c40-30 172-30 212 0"/>
+      </g>
+      <!-- parede abdominal -->
+      <g class="c-parede" fill="none" stroke="#33203D" stroke-width="3" stroke-linecap="round">
+        <path class="c-parede-e" d="M104 130c-14 60-14 140 6 200"/>
+        <path class="c-parede-d" d="M316 130c14 60 14 140-6 200"/>
+      </g>
+      <!-- diafragma -->
+      <path class="c-diafragma" d="M104 140C130 70 290 70 316 140" fill="none" stroke="#936CA0" stroke-width="7" stroke-linecap="round"/>
+      <!-- assoalho -->
+      <path class="c-assoalho" d="M110 330C150 372 270 372 310 330" fill="none" stroke="#936CA0" stroke-width="7" stroke-linecap="round"/>
+      <!-- pelve estilizada -->
+      <g class="c-pelve" fill="none" stroke="#C9B6D2" stroke-width="2.5" stroke-linejoin="round">
+        <path d="M96 300c-10 30 0 62 34 78"/><path d="M324 300c10 30 0 62-34 78"/>
+        <path d="M168 392h84"/>
+      </g>
+      <!-- setas -->
+      <g class="c-setas c-setas--desce" fill="none" stroke="#936CA0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M210 176v36m-9-9 9 9 9-9"/>
+        <path d="M210 262v36m-9-9 9 9 9-9"/>
+        <path d="M62 230h-26m9-9-9 9 9 9"/><path d="M358 230h26m-9-9 9 9-9 9"/>
+      </g>
+      <g class="c-setas c-setas--sobe" fill="none" stroke="#936CA0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M210 212v-36m-9 9 9-9 9 9"/>
+        <path d="M210 298v-36m-9 9 9-9 9 9"/>
+        <path d="M36 230h26m-9-9 9 9-9 9"/><path d="M384 230h-26m9-9-9 9 9 9"/>
+      </g>
+      <!-- rótulos -->
+      <g class="c-rotulos" font-family="Figtree, sans-serif" font-size="15" font-weight="600" fill="#5E4A68">
+        <text x="210" y="46" text-anchor="middle">Diafragma</text>
+        <text x="210" y="252" text-anchor="middle" fill="#9C8AA5" font-weight="500">Abdômen</text>
+        <text x="210" y="440" text-anchor="middle">Assoalho pélvico</text>
+      </g>
+    </svg>
+    <figcaption>
+      <span class="cilindro__fase js-fase-resp">Repouso</span>
+      <span class="cilindro__barra"><i class="js-barra"></i></span>
+    </figcaption>
+  </figure>
+
+  <div class="respirar__bio">
+    <video src="assets/video/biofeedback.mp4" muted loop playsinline autoplay preload="metadata" aria-label="Tela de biofeedback durante uma sessão"></video>
+    <p><strong>Biofeedback:</strong> na sessão, você vê na tela a musculatura contraindo e relaxando. Fica muito mais fácil aprender.</p>
+  </div>
+</section>
+
+<!-- ============ PASSO A PASSO ============ -->
+<section class="passos" id="como-funciona">
+  <div class="passos__cab">
+    <p class="selo"><svg><use href="#flor"/></svg> Do primeiro contato à alta</p>
+    <h2 class="titulo">Como funcionam <em>as sessões</em></h2>
+  </div>
+  <ol class="passos__lista">
+    <li>
+      <span class="passos__n">1</span>
+      <h3>Avaliação funcional</h3>
+      <p>Uma conversa e uma avaliação completas para entender sua história, seus sintomas e seus objetivos, em qualquer fase da vida.</p>
+    </li>
+    <li>
+      <span class="passos__n">2</span>
+      <h3>Plano terapêutico</h3>
+      <p>Um plano sob medida, com as técnicas mais indicadas para você. Explicamos cada etapa para que você entenda o seu tratamento.</p>
+    </li>
+    <li>
+      <span class="passos__n">3</span>
+      <h3>Sessões individuais</h3>
+      <p>Atendimento individual e sem pressa, em sala reservada, com acompanhamento da sua evolução a cada encontro. Em geral, semanal.</p>
+    </li>
+  </ol>
+  <img class="passos__foto" src="assets/img/ailla-modelo-pelve.jpg" alt="Fisioterapeuta explica a anatomia da pelve com um modelo durante a consulta" loading="lazy" width="1185" height="1200">
+</section>
+
+<!-- ============ EQUIPE ============ -->
+<section class="equipe" id="equipe">
+  <div class="equipe__cab">
+    <p class="selo"><svg><use href="#flor"/></svg> Quem cuida de você</p>
+    <h2 class="titulo">Duas fisioterapeutas, <em>uma mesma escuta.</em></h2>
+  </div>
+  <div class="equipe__grade">
+    <article class="pessoa">
+      <div class="pessoa__foto"><img src="assets/img/ailla-retrato.jpg" alt="Ailla Siqueira, fisioterapeuta" loading="lazy" width="933" height="1400"></div>
+      <div class="pessoa__info">
+        <h3>Ailla Siqueira</h3>
+        <p class="pessoa__cargo">Sócia-proprietária e fisioterapeuta<br>CREFITO 170216-F</p>
+        <ul>
+          <li>Formada há 15 anos, com atuação em saúde da mulher</li>
+          <li>Título de Especialista Profissional em Fisioterapia na Saúde da Mulher</li>
+          <li>Pós-graduações em Saúde da Mulher, Acupuntura Integrativa, Traumato-Ortopédica Funcional e Esportiva e Saúde da Família</li>
+          <li>Atuou no HRSM no intraparto, no pós-parto imediato e na gestação de alto risco</li>
+          <li>Preceptora do curso Pós-parto: da fase aguda à fase crônica</li>
+        </ul>
+      </div>
+    </article>
+    <article class="pessoa">
+      <div class="pessoa__foto"><img src="assets/img/fernanda-retrato.jpg" alt="Fernanda Guimarães, fisioterapeuta" loading="lazy" width="933" height="1400"></div>
+      <div class="pessoa__info">
+        <h3>Fernanda Guimarães</h3>
+        <p class="pessoa__cargo">Sócia-proprietária e responsável técnica<br>CREFITO 217593-F</p>
+        <ul>
+          <li>Formada em 2015, atuando em fisioterapia pélvica e cuidado feminino</li>
+          <li>Título de Especialista Profissional em Fisioterapia na Saúde da Mulher</li>
+          <li>Pós-graduações em Fisioterapia Pélvica Uroginecologia Funcional e em Acupuntura Integrativa</li>
+          <li>Cursos em fisioterapia pélvica e Medicina Tradicional Chinesa</li>
+          <li>Mãe de dois, com dois partos vaginais</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ SERVIÇOS INTEGRATIVOS ============ -->
+<section class="servicos" id="servicos">
+  <div class="servicos__cab">
+    <p class="selo"><svg><use href="#flor"/></svg> Cuidado integrativo</p>
+    <h2 class="titulo">Além da pelve, <em>o corpo inteiro.</em></h2>
+    <p>Passe o mouse ou toque nos cartões para ver cada atendimento.</p>
+  </div>
+  <div class="servicos__grade">
+    <article class="servico" tabindex="0">
+      <video data-src="assets/video/acupuntura.mp4" muted loop playsinline preload="none" poster="assets/img/poster-acupuntura.jpg"></video>
+      <div class="servico__txt"><h3>Acupuntura</h3><p>Regulação do sistema nervoso e hormonal, ajudando na ansiedade, no sono e em dores inflamatórias femininas.</p></div>
+    </article>
+    <article class="servico" tabindex="0">
+      <video data-src="assets/video/osteopatia.mp4" muted loop playsinline preload="none" poster="assets/img/poster-osteopatia.jpg"></video>
+      <div class="servico__txt"><h3>Osteopatia</h3><p>Terapia manual que equilibra as estruturas do corpo e trata dores na coluna, tensões e desequilíbrios posturais.</p></div>
+    </article>
+    <article class="servico" tabindex="0">
+      <img src="assets/img/taping-hospital.jpg" alt="" loading="lazy">
+      <div class="servico__txt"><h3>Taping pós-parto</h3><p>Bandagens funcionais para suporte abdominal e redução de inchaço, com mais segurança nos primeiros movimentos.</p></div>
+    </article>
+    <article class="servico" tabindex="0">
+      <video data-src="assets/video/drenagem.mp4" muted loop playsinline preload="none" poster="assets/img/poster-drenagem.jpg"></video>
+      <div class="servico__txt"><h3>Drenagem linfática</h3><p>Redução de retenção de líquidos e edemas, um suporte na gestação e no pós-operatório.</p></div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ CONVÊNIOS ============ -->
+<section class="convenios" id="convenios">
+  <div class="convenios__texto">
+    <p class="selo"><svg><use href="#flor"/></svg> Convênios e reembolso</p>
+    <h2 class="titulo">Seu plano <em>atende aqui?</em></h2>
+    <p>Digite o nome do seu convênio. Se ele não estiver na lista, não se preocupe: fornecemos todos os documentos para você pedir o reembolso. Também atendemos particular.</p>
+    <div class="busca">
+      <label for="busca-plano" class="sr">Nome do convênio</label>
+      <input id="busca-plano" type="search" placeholder="Ex.: Saúde Caixa, GDF Saúde, Unimed" autocomplete="off">
+      <div class="busca__res" aria-live="polite"></div>
+    </div>
+  </div>
+  <div class="convenios__listas">
+    <div class="abas" role="tablist">
+      <button role="tab" aria-selected="true" class="ativo" data-aba="fisio">Fisioterapia <span class="js-n-fisio"></span></button>
+      <button role="tab" aria-selected="false" data-aba="acup">Acupuntura <span class="js-n-acup"></span></button>
+    </div>
+    <ul class="planos" data-lista="fisio"></ul>
+    <ul class="planos" data-lista="acup" hidden></ul>
+  </div>
+</section>
+
+<!-- ============ DÚVIDAS ============ -->
+<section class="duvidas" id="duvidas">
+  <div class="duvidas__cab">
+    <p class="selo"><svg><use href="#flor"/></svg> Dúvidas</p>
+    <h2 class="titulo">Perguntas que <em>a gente sempre ouve</em></h2>
+    <img src="assets/img/duas-conversando.jpg" alt="Ailla e Fernanda conversando na clínica" loading="lazy" width="1400" height="933">
+  </div>
+  <div class="duvidas__lista">
+    <details open>
+      <summary>Fisioterapia pélvica é só fazer exercício de contração?</summary>
+      <p>Não. O tratamento é bem mais amplo e inclui terapia manual, biofeedback, eletroestimulação e orientações para o dia a dia. Exercícios isolados, sem avaliação, podem até atrapalhar.</p>
+    </details>
+    <details>
+      <summary>Na gestação, não é só “rebolar na bola”?</summary>
+      <p>Vai muito além. Trabalhamos respiração, fortalecimento e relaxamento do assoalho pélvico, alinhamento postural, mobilidade da pelve, prevenção de dores e preparo para o parto.</p>
+    </details>
+    <details>
+      <summary>Estou na menopausa. Ajuda no ressecamento?</summary>
+      <p>Pode ajudar. Com técnicas que melhoram a circulação e o tônus da região, além de orientações para o dia a dia, muitas mulheres relatam mais conforto. Na avaliação indicamos o melhor caminho para o seu caso.</p>
+    </details>
+    <details>
+      <summary>Qual a frequência das sessões?</summary>
+      <p>Depende do seu objetivo e do que aparecer na avaliação. Em geral, as sessões são semanais e o plano é ajustado conforme a sua evolução.</p>
+    </details>
+    <details>
+      <summary>Quem não tem sintomas pode fazer?</summary>
+      <p>Sim. A fisioterapia pélvica também é preventiva: ajuda a conhecer e fortalecer a região, preparar o corpo para a gestação e o parto e cuidar da saúde íntima em todas as fases.</p>
+    </details>
+    <details>
+      <summary>Vocês atendem online?</summary>
+      <p>Sim. O atendimento é presencial na Asa Norte e também online. No formulário você escolhe o formato que prefere.</p>
+    </details>
+  </div>
+</section>
+
+<!-- ============ CTA ESCURO ============ -->
+<section class="chamada" aria-labelledby="chamada-titulo">
+  <div class="chamada__texto">
+    <p class="chamada__pre">Pronta para se sentir melhor?</p>
+    <h2 id="chamada-titulo">Cuidando de quem nasceu para cuidar. <em>Você está em boas mãos.</em></h2>
+    <div class="chamada__acoes">
+      <button class="btn btn--claro js-form" data-origem="Faixa final">Agendar minha avaliação <svg><use href="#i-arrow"/></svg></button>
+      <div class="chamada__prova">
+        <span class="avatares"><img src="assets/img/ailla-retrato.jpg" alt=""><img src="assets/img/fernanda-retrato.jpg" alt=""><i><svg><use href="#flor"/></svg></i></span>
+        <span><strong>+1.000 mulheres</strong><small>já receberam nossos cuidados</small></span>
+      </div>
+    </div>
+  </div>
+  <div class="chamada__img" aria-hidden="true"><img src="assets/img/pelve-glow.jpg" alt="" loading="lazy"></div>
+</section>
+</main>
+
+<!-- ============ RODAPÉ ============ -->
+<footer class="rodape">
+  <div class="rodape__grade">
+    <div class="rodape__marca">
+      <img src="assets/img/logo-horizontal.png" alt="Viver Mulher" width="170" height="41">
+      <p>Fisioterapia pélvica integrativa para mulheres em todas as fases da vida.</p>
+      <a class="rodape__ig" href="https://www.instagram.com/clinicavivermulher/" target="_blank" rel="noopener">@clinicavivermulher</a>
+    </div>
+    <div>
+      <h4>Navegue</h4>
+      <a href="#clinica">A clínica</a><a href="#fases">Para você</a><a href="#equipe">Equipe</a><a href="#convenios">Convênios</a><a href="#duvidas">Dúvidas</a>
+    </div>
+    <div>
+      <h4>Tratamentos</h4>
+      <span>Fisioterapia pélvica</span><span>Gestação e pós-parto</span><span>Acupuntura</span><span>Osteopatia</span><span>Drenagem linfática</span>
+    </div>
+    <div>
+      <h4>Contato</h4>
+      <button class="rodape__link js-form" data-origem="Rodapé">WhatsApp (61) 98211-2422</button>
+      <a href="tel:+556141048620">(61) 4104-8620</a>
+      <span>SRTVN Quadra 701, Conjunto C<br>Centro Empresarial Norte, salas 526 e 528<br>Asa Norte, Brasília, DF</span>
+    </div>
+    <div>
+      <h4>Atendimento</h4>
+      <span>Presencial e online</span><span>Particular e convênios</span><span>Documentos para reembolso</span>
+    </div>
+  </div>
+  <div class="rodape__base">
+    <span>© 2026 Clínica Viver Mulher. CNPJ 42.769.328/0001-17</span>
+    <span>Responsável técnica: Fernanda Guimarães, CREFITO 217593-F</span>
+    <span>Os resultados dependem da avaliação e da resposta individual de cada paciente.</span>
+  </div>
+</footer>
+
+<button class="wa-flutuante js-form" data-origem="Botão de WhatsApp" aria-label="Falar pelo WhatsApp"><svg><use href="#i-wa"/></svg></button>
+
+<!-- ============ MODAL VÍDEO ============ -->
+<div class="modal-video" hidden>
+  <button class="modal-video__fechar" aria-label="Fechar vídeo">×</button>
+  <video controls playsinline></video>
+</div>
+
+<!-- ============ FORMULÁRIO DE QUALIFICAÇÃO ============ -->
+<div class="form-modal" role="dialog" aria-modal="true" aria-labelledby="form-titulo" hidden>
+  <div class="form-modal__fundo" data-fechar></div>
+  <div class="form-modal__caixa">
+    <button class="form-modal__fechar" data-fechar aria-label="Fechar formulário">×</button>
+    <div class="form-modal__topo">
+      <svg class="form-modal__flor"><use href="#flor"/></svg>
+      <div>
+        <p id="form-titulo" class="form-modal__titulo">Vamos entender o seu momento</p>
+        <p class="form-modal__sub">Leva menos de 1 minuto. Assim a equipe já chega preparada na conversa.</p>
+      </div>
+    </div>
+    <div class="form-modal__prog" aria-hidden="true"><i></i></div>
+
+    <form class="qf" novalidate>
+      <!-- passo 1 -->
+      <fieldset class="qf__passo ativo" data-passo="1">
+        <legend>O que trouxe você até aqui?</legend>
+        <p class="qf__dica">Pode marcar mais de uma opção.</p>
+        <div class="opcoes" data-nome="motivo" data-multi="1">
+          <button type="button">Escapes de urina</button>
+          <button type="button">Gestação</button>
+          <button type="button">Pós-parto ou diástase</button>
+          <button type="button">Dor pélvica ou na relação</button>
+          <button type="button">Endometriose ou cólicas</button>
+          <button type="button">Menopausa</button>
+          <button type="button">Intestino</button>
+          <button type="button">Prevenção e autoconhecimento</button>
+          <button type="button">Acupuntura</button>
+          <button type="button">Osteopatia</button>
+          <button type="button">Drenagem ou taping</button>
+        </div>
+      </fieldset>
+      <!-- passo 2 -->
+      <fieldset class="qf__passo" data-passo="2">
+        <legend>Há quanto tempo isso acontece?</legend>
+        <div class="opcoes opcoes--col" data-nome="tempo">
+          <button type="button">Começou agora, menos de 3 meses</button>
+          <button type="button">Entre 3 meses e 1 ano</button>
+          <button type="button">Mais de 1 ano</button>
+          <button type="button">Não é um sintoma, quero prevenir ou me preparar</button>
+        </div>
+      </fieldset>
+      <!-- passo 3 -->
+      <fieldset class="qf__passo" data-passo="3">
+        <legend>Como prefere ser atendida?</legend>
+        <div class="opcoes" data-nome="formato">
+          <button type="button">Presencial na Asa Norte</button>
+          <button type="button">Online</button>
+          <button type="button">Ainda não sei</button>
+        </div>
+        <p class="qf__rotulo">E o pagamento?</p>
+        <div class="opcoes" data-nome="pagamento">
+          <button type="button">Convênio</button>
+          <button type="button">Particular</button>
+          <button type="button">Quero entender o reembolso</button>
+        </div>
+        <div class="qf__plano" hidden>
+          <label for="qf-plano">Qual convênio?</label>
+          <input id="qf-plano" type="text" list="lista-planos" placeholder="Digite o nome do plano">
+          <datalist id="lista-planos"></datalist>
+          <p class="qf__plano-res"></p>
+        </div>
+      </fieldset>
+      <!-- passo 4 -->
+      <fieldset class="qf__passo" data-passo="4">
+        <legend>Qual período fica melhor para você?</legend>
+        <div class="opcoes" data-nome="periodo">
+          <button type="button">Manhã</button>
+          <button type="button">Tarde</button>
+          <button type="button">Tanto faz</button>
+        </div>
+        <div class="qf__campos">
+          <label>Seu nome<input type="text" name="nome" autocomplete="given-name" required placeholder="Como gosta de ser chamada"></label>
+          <label>WhatsApp<input type="tel" name="tel" autocomplete="tel" required placeholder="(61) 90000-0000" inputmode="tel"></label>
+        </div>
+        <p class="qf__privacidade">Seus dados são usados só para a equipe da Viver Mulher entrar em contato.</p>
+      </fieldset>
+
+      <p class="qf__erro" aria-live="assertive"></p>
+      <div class="qf__nav">
+        <button type="button" class="qf__voltar">Voltar</button>
+        <button type="button" class="btn btn--escuro qf__avancar">Continuar <svg><use href="#i-arrow"/></svg></button>
+      </div>
+    </form>
+
+    <div class="qf__fim" hidden>
+      <svg class="check" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="36"/><path d="M24 41l11 11 22-24"/></svg>
+      <p class="qf__fim-titulo">Tudo certo, <span class="js-nome"></span>!</p>
+      <p class="qf__fim-txt">Recebemos suas respostas. Agora é só abrir o WhatsApp: sua mensagem já vai pronta com o resumo, e a equipe responde para combinar o melhor horário.</p>
+      <div class="qf__fim-acoes">
+        <a class="btn btn--wa js-wa" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> Ir para o WhatsApp</a>
+        <button type="button" class="btn btn--linha js-refazer">Refazer formulário</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
